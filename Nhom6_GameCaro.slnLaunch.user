@@ -1,0 +1,28 @@
+[
+  {
+    "Name": "Server-Client",
+    "Projects": [
+      {
+        "Path": "CaroGameServer\\CaroGameServer.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "CaroGameClient\\CaroGameClient.csproj",
+        "Action": "Start"
+      }
+    ]
+  },
+  {
+    "Name": "Test",
+    "Projects": [
+      {
+        "Path": "CaroGameServer\\CaroGameServer.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "MultiClientTester\\MultiClientTester.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

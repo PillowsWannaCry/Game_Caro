@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36202.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CaroGameServer", "CaroGameServer\CaroGameServer.csproj", "{B9912D33-7495-492C-BE45-39074303F113}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CaroGameClient", "CaroGameClient\CaroGameClient.csproj", "{93A27F36-2887-4B3E-8AC2-74246DC358D7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CaroGameLibrary", "CaroGameLibrary\CaroGameLibrary.csproj", "{B46B37F9-CA0E-4B93-9EA9-B9E74D6789DF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B9912D33-7495-492C-BE45-39074303F113}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B9912D33-7495-492C-BE45-39074303F113}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B9912D33-7495-492C-BE45-39074303F113}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B9912D33-7495-492C-BE45-39074303F113}.Release|Any CPU.Build.0 = Release|Any CPU
+		{93A27F36-2887-4B3E-8AC2-74246DC358D7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{93A27F36-2887-4B3E-8AC2-74246DC358D7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{93A27F36-2887-4B3E-8AC2-74246DC358D7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{93A27F36-2887-4B3E-8AC2-74246DC358D7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B46B37F9-CA0E-4B93-9EA9-B9E74D6789DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B46B37F9-CA0E-4B93-9EA9-B9E74D6789DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B46B37F9-CA0E-4B93-9EA9-B9E74D6789DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B46B37F9-CA0E-4B93-9EA9-B9E74D6789DF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B94D078F-31AB-4501-8C8C-448AA797B6DF}
+	EndGlobalSection
+EndGlobal

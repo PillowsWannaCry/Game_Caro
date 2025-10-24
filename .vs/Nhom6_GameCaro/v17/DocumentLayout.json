@@ -1,0 +1,400 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B9912D33-7495-492C-BE45-39074303F113}|CaroGameServer\\CaroGameServer.csproj|C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\carogameserver\\server.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9912D33-7495-492C-BE45-39074303F113}|CaroGameServer\\CaroGameServer.csproj|solutionrelative:carogameserver\\server.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93A27F36-2887-4B3E-8AC2-74246DC358D7}|CaroGameClient\\CaroGameClient.csproj|C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\carogameclient\\forms\\menuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{93A27F36-2887-4B3E-8AC2-74246DC358D7}|CaroGameClient\\CaroGameClient.csproj|solutionrelative:carogameclient\\forms\\menuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93A27F36-2887-4B3E-8AC2-74246DC358D7}|CaroGameClient\\CaroGameClient.csproj|C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\carogameclient\\forms\\menuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93A27F36-2887-4B3E-8AC2-74246DC358D7}|CaroGameClient\\CaroGameClient.csproj|solutionrelative:carogameclient\\forms\\menuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93A27F36-2887-4B3E-8AC2-74246DC358D7}|CaroGameClient\\CaroGameClient.csproj|C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\carogameclient\\forms\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93A27F36-2887-4B3E-8AC2-74246DC358D7}|CaroGameClient\\CaroGameClient.csproj|solutionrelative:carogameclient\\forms\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B46B37F9-CA0E-4B93-9EA9-B9E74D6789DF}|CaroGameLibrary\\CaroGameLibrary.csproj|C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\carogamelibrary\\models\\socketdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B46B37F9-CA0E-4B93-9EA9-B9E74D6789DF}|CaroGameLibrary\\CaroGameLibrary.csproj|solutionrelative:carogamelibrary\\models\\socketdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B46B37F9-CA0E-4B93-9EA9-B9E74D6789DF}|CaroGameLibrary\\CaroGameLibrary.csproj|C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\carogamelibrary\\constant\\cons.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B46B37F9-CA0E-4B93-9EA9-B9E74D6789DF}|CaroGameLibrary\\CaroGameLibrary.csproj|solutionrelative:carogamelibrary\\constant\\cons.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9912D33-7495-492C-BE45-39074303F113}|CaroGameServer\\CaroGameServer.csproj|C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\carogameserver\\clienthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9912D33-7495-492C-BE45-39074303F113}|CaroGameServer\\CaroGameServer.csproj|solutionrelative:carogameserver\\clienthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9912D33-7495-492C-BE45-39074303F113}|CaroGameServer\\CaroGameServer.csproj|C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\carogameserver\\gameroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9912D33-7495-492C-BE45-39074303F113}|CaroGameServer\\CaroGameServer.csproj|solutionrelative:carogameserver\\gameroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93A27F36-2887-4B3E-8AC2-74246DC358D7}|CaroGameClient\\CaroGameClient.csproj|C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\carogameclient\\forms\\gameroomform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93A27F36-2887-4B3E-8AC2-74246DC358D7}|CaroGameClient\\CaroGameClient.csproj|solutionrelative:carogameclient\\forms\\gameroomform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93A27F36-2887-4B3E-8AC2-74246DC358D7}|CaroGameClient\\CaroGameClient.csproj|C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\carogameclient\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93A27F36-2887-4B3E-8AC2-74246DC358D7}|CaroGameClient\\CaroGameClient.csproj|solutionrelative:carogameclient\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B46B37F9-CA0E-4B93-9EA9-B9E74D6789DF}|CaroGameLibrary\\CaroGameLibrary.csproj|C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\carogamelibrary\\database\\databasemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B46B37F9-CA0E-4B93-9EA9-B9E74D6789DF}|CaroGameLibrary\\CaroGameLibrary.csproj|solutionrelative:carogamelibrary\\database\\databasemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93A27F36-2887-4B3E-8AC2-74246DC358D7}|CaroGameClient\\CaroGameClient.csproj|C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\carogameclient\\forms\\gameroomform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{93A27F36-2887-4B3E-8AC2-74246DC358D7}|CaroGameClient\\CaroGameClient.csproj|solutionrelative:carogameclient\\forms\\gameroomform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9912D33-7495-492C-BE45-39074303F113}|CaroGameServer\\CaroGameServer.csproj|c:\\users\\ntlxx\\onedrive\\desktop\\nhom6_gamecaro\\carogameserver\\serverform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9912D33-7495-492C-BE45-39074303F113}|CaroGameServer\\CaroGameServer.csproj|solutionrelative:carogameserver\\serverform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93A27F36-2887-4B3E-8AC2-74246DC358D7}|CaroGameClient\\CaroGameClient.csproj|C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\carogameclient\\manager\\chessboardmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93A27F36-2887-4B3E-8AC2-74246DC358D7}|CaroGameClient\\CaroGameClient.csproj|solutionrelative:carogameclient\\manager\\chessboardmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93A27F36-2887-4B3E-8AC2-74246DC358D7}|CaroGameClient\\CaroGameClient.csproj|C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\carogameclient\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93A27F36-2887-4B3E-8AC2-74246DC358D7}|CaroGameClient\\CaroGameClient.csproj|solutionrelative:carogameclient\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B46B37F9-CA0E-4B93-9EA9-B9E74D6789DF}|CaroGameLibrary\\CaroGameLibrary.csproj|C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\carogamelibrary\\models\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B46B37F9-CA0E-4B93-9EA9-B9E74D6789DF}|CaroGameLibrary\\CaroGameLibrary.csproj|solutionrelative:carogamelibrary\\models\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B46B37F9-CA0E-4B93-9EA9-B9E74D6789DF}|CaroGameLibrary\\CaroGameLibrary.csproj|C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\carogamelibrary\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B46B37F9-CA0E-4B93-9EA9-B9E74D6789DF}|CaroGameLibrary\\CaroGameLibrary.csproj|solutionrelative:carogamelibrary\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9912D33-7495-492C-BE45-39074303F113}|CaroGameServer\\CaroGameServer.csproj|C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\carogameserver\\aimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9912D33-7495-492C-BE45-39074303F113}|CaroGameServer\\CaroGameServer.csproj|solutionrelative:carogameserver\\aimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9912D33-7495-492C-BE45-39074303F113}|CaroGameServer\\CaroGameServer.csproj|C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\carogameserver\\serverform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B9912D33-7495-492C-BE45-39074303F113}|CaroGameServer\\CaroGameServer.csproj|solutionrelative:carogameserver\\serverform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9912D33-7495-492C-BE45-39074303F113}|CaroGameServer\\CaroGameServer.csproj|C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\carogameserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9912D33-7495-492C-BE45-39074303F113}|CaroGameServer\\CaroGameServer.csproj|solutionrelative:carogameserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93A27F36-2887-4B3E-8AC2-74246DC358D7}|CaroGameClient\\CaroGameClient.csproj|C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\carogameclient\\forms\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{93A27F36-2887-4B3E-8AC2-74246DC358D7}|CaroGameClient\\CaroGameClient.csproj|solutionrelative:carogameclient\\forms\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93A27F36-2887-4B3E-8AC2-74246DC358D7}|CaroGameClient\\CaroGameClient.csproj|C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\carogameclient\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{93A27F36-2887-4B3E-8AC2-74246DC358D7}|CaroGameClient\\CaroGameClient.csproj|solutionrelative:carogameclient\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 150,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{de1fc918-f32e-4dd7-a915-1792a051f26b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameClient\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "CaroGameClient\\Forms\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameClient\\Forms\\LoginForm.cs [Design]",
+              "RelativeToolTip": "CaroGameClient\\Forms\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T16:33:46.937Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ServerForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameServer\\ServerForm.cs",
+              "RelativeDocumentMoniker": "CaroGameServer\\ServerForm.cs",
+              "ToolTip": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameServer\\ServerForm.cs [Design]",
+              "RelativeToolTip": "CaroGameServer\\ServerForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T03:45:42.576Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameLibrary\\Models\\User.cs",
+              "RelativeDocumentMoniker": "CaroGameLibrary\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameLibrary\\Models\\User.cs",
+              "RelativeToolTip": "CaroGameLibrary\\Models\\User.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAmwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T12:09:11.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ServerForm.cs",
+              "DocumentMoniker": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameServer\\ServerForm.cs",
+              "RelativeDocumentMoniker": "CaroGameServer\\ServerForm.cs",
+              "ToolTip": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameServer\\ServerForm.cs",
+              "RelativeToolTip": "CaroGameServer\\ServerForm.cs",
+              "ViewState": "AgIAAMMBAAAAAAAAAAAqwN0BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T04:14:53.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AIManager.cs",
+              "DocumentMoniker": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameServer\\AIManager.cs",
+              "RelativeDocumentMoniker": "CaroGameServer\\AIManager.cs",
+              "ToolTip": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameServer\\AIManager.cs",
+              "RelativeToolTip": "CaroGameServer\\AIManager.cs",
+              "ViewState": "AgIAAHwBAAAAAAAAAAAuwJcBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T15:56:35.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Server.cs",
+              "DocumentMoniker": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameServer\\Server.cs",
+              "RelativeDocumentMoniker": "CaroGameServer\\Server.cs",
+              "ToolTip": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameServer\\Server.cs",
+              "RelativeToolTip": "CaroGameServer\\Server.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAqwF8BAABzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T00:08:35.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameClient\\Client.cs",
+              "RelativeDocumentMoniker": "CaroGameClient\\Client.cs",
+              "ToolTip": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameClient\\Client.cs",
+              "RelativeToolTip": "CaroGameClient\\Client.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAAwJcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T00:11:56.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DatabaseManager.cs",
+              "DocumentMoniker": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameLibrary\\Database\\DatabaseManager.cs",
+              "RelativeDocumentMoniker": "CaroGameLibrary\\Database\\DatabaseManager.cs",
+              "ToolTip": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameLibrary\\Database\\DatabaseManager.cs",
+              "RelativeToolTip": "CaroGameLibrary\\Database\\DatabaseManager.cs",
+              "ViewState": "AgIAAIEBAAAAAAAAAAAuwJYBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T00:37:46.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GameRoom.cs",
+              "DocumentMoniker": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameServer\\GameRoom.cs",
+              "RelativeDocumentMoniker": "CaroGameServer\\GameRoom.cs",
+              "ToolTip": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameServer\\GameRoom.cs",
+              "RelativeToolTip": "CaroGameServer\\GameRoom.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T09:23:59.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ClientHandler.cs",
+              "DocumentMoniker": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameServer\\ClientHandler.cs",
+              "RelativeDocumentMoniker": "CaroGameServer\\ClientHandler.cs",
+              "ToolTip": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameServer\\ClientHandler.cs",
+              "RelativeToolTip": "CaroGameServer\\ClientHandler.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAQwF0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T09:10:01.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GameRoomForm.cs",
+              "DocumentMoniker": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameClient\\Forms\\GameRoomForm.cs",
+              "RelativeDocumentMoniker": "CaroGameClient\\Forms\\GameRoomForm.cs",
+              "ToolTip": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameClient\\Forms\\GameRoomForm.cs",
+              "RelativeToolTip": "CaroGameClient\\Forms\\GameRoomForm.cs",
+              "ViewState": "AgIAAM0AAAAAAAAAAAAqwNwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T08:33:31.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ChessBoardManager.cs",
+              "DocumentMoniker": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameClient\\Manager\\ChessBoardManager.cs",
+              "RelativeDocumentMoniker": "CaroGameClient\\Manager\\ChessBoardManager.cs",
+              "ToolTip": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameClient\\Manager\\ChessBoardManager.cs",
+              "RelativeToolTip": "CaroGameClient\\Manager\\ChessBoardManager.cs",
+              "ViewState": "AgIAAN8AAAAAAAAAAAAiwPcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T08:31:54.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameLibrary\\Models\\Player.cs",
+              "RelativeDocumentMoniker": "CaroGameLibrary\\Models\\Player.cs",
+              "ToolTip": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameLibrary\\Models\\Player.cs",
+              "RelativeToolTip": "CaroGameLibrary\\Models\\Player.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAmwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T08:28:44.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GameRoomForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameClient\\Forms\\GameRoomForm.cs",
+              "RelativeDocumentMoniker": "CaroGameClient\\Forms\\GameRoomForm.cs",
+              "ToolTip": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameClient\\Forms\\GameRoomForm.cs [Design]",
+              "RelativeToolTip": "CaroGameClient\\Forms\\GameRoomForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T08:12:22.339Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RegisterForm.cs",
+              "DocumentMoniker": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameClient\\Forms\\RegisterForm.cs",
+              "RelativeDocumentMoniker": "CaroGameClient\\Forms\\RegisterForm.cs",
+              "ToolTip": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameClient\\Forms\\RegisterForm.cs",
+              "RelativeToolTip": "CaroGameClient\\Forms\\RegisterForm.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAqwG8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T01:47:41.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameClient\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "CaroGameClient\\Forms\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameClient\\Forms\\LoginForm.cs",
+              "RelativeToolTip": "CaroGameClient\\Forms\\LoginForm.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAqwGYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T01:46:02.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Cons.cs",
+              "DocumentMoniker": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameLibrary\\Constant\\Cons.cs",
+              "RelativeDocumentMoniker": "CaroGameLibrary\\Constant\\Cons.cs",
+              "ToolTip": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameLibrary\\Constant\\Cons.cs",
+              "RelativeToolTip": "CaroGameLibrary\\Constant\\Cons.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAwBEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T01:42:43.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RegisterForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameClient\\Forms\\RegisterForm.cs",
+              "RelativeDocumentMoniker": "CaroGameClient\\Forms\\RegisterForm.cs",
+              "ToolTip": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameClient\\Forms\\RegisterForm.cs [Design]",
+              "RelativeToolTip": "CaroGameClient\\Forms\\RegisterForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T01:41:24.648Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MenuForm.cs",
+              "DocumentMoniker": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameClient\\Forms\\MenuForm.cs",
+              "RelativeDocumentMoniker": "CaroGameClient\\Forms\\MenuForm.cs",
+              "ToolTip": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameClient\\Forms\\MenuForm.cs",
+              "RelativeToolTip": "CaroGameClient\\Forms\\MenuForm.cs",
+              "ViewState": "AgIAAE0BAAAAAAAAAAAuwB4BAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T00:44:48.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MenuForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameClient\\Forms\\MenuForm.cs",
+              "RelativeDocumentMoniker": "CaroGameClient\\Forms\\MenuForm.cs",
+              "ToolTip": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameClient\\Forms\\MenuForm.cs [Design]",
+              "RelativeToolTip": "CaroGameClient\\Forms\\MenuForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T00:44:23.916Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SocketData.cs",
+              "DocumentMoniker": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameLibrary\\Models\\SocketData.cs",
+              "RelativeDocumentMoniker": "CaroGameLibrary\\Models\\SocketData.cs",
+              "ToolTip": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameLibrary\\Models\\SocketData.cs",
+              "RelativeToolTip": "CaroGameLibrary\\Models\\SocketData.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAuwFgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T00:26:45.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameServer\\Program.cs",
+              "RelativeDocumentMoniker": "CaroGameServer\\Program.cs",
+              "ToolTip": "C:\\Users\\ntlxx\\OneDrive\\Desktop\\Nhom6_GameCaro\\CaroGameServer\\Program.cs",
+              "RelativeToolTip": "CaroGameServer\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBMAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T00:07:34.508Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
